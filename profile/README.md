@@ -1,8 +1,4 @@
-A principal-led software practice in Toronto: creative front-end and motion, custom software, AI tooling and infrastructure. You work with the person writing the code.
-
-Agencies: white-label front-end and motion, on your deadline. Client work and how it runs are on [workingmodel.co](https://www.workingmodel.co).
-
-**Open source**
+The client work (white-label front-end and motion for agencies, custom software, AI tooling) is on [workingmodel.co](https://www.workingmodel.co). What's here is the open source.
 
 - **[figma-vector-mcp](https://github.com/workingmodel/figma-vector-mcp)**: lets Claude or any MCP client draw fully editable vectors in Figma. 58 tools.
 - **[agent-evals](https://github.com/workingmodel/agent-evals)**: unit tests for Claude Code agents. Golden tasks, rule checks, LLM-judge rubrics and a regression gate.
