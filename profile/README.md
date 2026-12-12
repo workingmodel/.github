@@ -1,4 +1,4 @@
-The client work (white-label front-end and motion for agencies, custom software, AI tooling) is on [workingmodel.co](https://www.workingmodel.co). What's here is the open source.
+The client work ([white-label front-end and motion for agencies](https://www.workingmodel.co/#agencies), custom software, AI tooling) is on [workingmodel.co](https://www.workingmodel.co). What's here is the open source.
 
 - **[figma-vector-mcp](https://github.com/workingmodel/figma-vector-mcp)**: lets Claude or any MCP client draw fully editable vectors in Figma. 58 tools.
 - **[agent-evals](https://github.com/workingmodel/agent-evals)**: unit tests for Claude Code agents. Golden tasks, rule checks, LLM-judge rubrics and a regression gate.
